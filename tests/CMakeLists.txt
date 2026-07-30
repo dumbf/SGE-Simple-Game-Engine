@@ -1,1 +1,2 @@
-include_directories(PRIVATE ${PROJECT_SOURCE_DIR}/include/sge/)
+link_libraries(SGE)
+add_executable(window window.cpp)
