@@ -1,3 +1,5 @@
+set -e
+
 echo CONFIGURING
 cmake . -B build/ -G"MinGW Makefiles" -DCMAKE_BUILD_TYPE=Debug
 
@@ -9,4 +11,4 @@ cmake --build build/
 echo -e "\n-------------------------------------------\n" 
 
 echo INSTALLING
-cmake --install build/
+cmake --install build/ --prefix build/install

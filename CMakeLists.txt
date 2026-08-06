@@ -9,4 +9,4 @@ add_subdirectory(external/)
 add_subdirectory(src/)
 add_subdirectory(tests/)
 
-install(TARGETS SGE window)
+install(TARGETS sge window)

@@ -1,6 +1,2 @@
 #pragma once
-
-namespace sge {
-    int init();
-    void deinit();
-}
+#define main sgeMain
